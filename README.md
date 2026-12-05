@@ -56,7 +56,8 @@ El hallazgo principal: un modelo entrenado solo con fotos de laboratorio casi no
 
 ## Datos
 
-Por su tamaño, las imágenes están en Google Drive: [enlace a la carpeta de Drive]
+Por su tamaño, las imágenes están en Google Drive: (https://drive.google.com/drive/folders/1lF1jpFB-LUScrWe77wHzTr8zWOdSDT2O?usp=sharing)
+
 
 | Carpeta | Contenido | Uso |
 | --- | --- | --- |
