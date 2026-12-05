@@ -1,0 +1,5 @@
+mancha_bacteriana
+sana
+tizon_tardio
+tizon_temprano
+virus_enrollamiento
