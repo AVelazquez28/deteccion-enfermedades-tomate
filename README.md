@@ -53,7 +53,7 @@ El hallazgo principal: un modelo entrenado solo con fotos de laboratorio casi no
     ├── matriz_confusion_C_campo.png
     └── ejemplos_predicciones.png
 ```
-
+  (los modelos .keras están en la carpeta de Google Drive)
 ## Datos
 
 Por su tamaño, las imágenes están en Google Drive: (https://drive.google.com/drive/folders/1lF1jpFB-LUScrWe77wHzTr8zWOdSDT2O?usp=sharing)
